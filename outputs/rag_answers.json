@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What is the total revenue of INFY in FY2023?",
+    "answer": "(Page 197) Revenue from operations | 2.18 | 1,36,592 \n 1,28,933\n\n(Page 277) Revenue from operations | 2.18 | 162,990 \n 153,670\n\n(Page 197) Total expenses | 1,05,933 \n 1,00,397",
+    "pass": true
+  },
+  {
+    "id": 2,
+    "question": "What is the operating margin of Infosys?",
+    "answer": "(Page 196) Total equity | 87,332 | 81,176\n\n(Page 204) Cash flow from operating activities:\n\n(Page 196) Other equity | 85,256 | 79,101",
+    "pass": false
+  },
+  {
+    "id": 3,
+    "question": "How many employees does INFY have?",
+    "answer": "(Page 278) Owners of the Company | 26,713 \n 26,233\n\n(Page 278) Owners of the Company | 27,167 \n 26,754\n\n(Page 197) Employee benefit expenses | 2.20 | 67,466 \n 65,139",
+    "pass": false
+  },
+  {
+    "id": 4,
+    "question": "What is the largest business segment by revenue?",
+    "answer": "(Page 277) Revenue from operations | 2.18 | 162,990 \n 153,670\n\n(Page 197) Revenue from operations | 2.18 | 1,36,592 \n 1,28,933\n\n(Page 204) Cash flow from operating activities:",
+    "pass": false
+  },
+  {
+    "id": 5,
+    "question": "What is the expected revenue growth for FY2024?",
+    "answer": "(Page 197) Revenue from operations | 2.18 | 1,36,592 \n 1,28,933\n\n(Page 277) Revenue from operations | 2.18 | 162,990 \n 153,670\n\n(Page 204) Profit for the year | 25,568 | 27,234",
+    "pass": true
+  }
+]

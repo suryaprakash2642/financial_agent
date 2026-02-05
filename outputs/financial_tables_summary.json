@@ -1,0 +1,100 @@
+{
+  "company": "INFY",
+  "balance_sheets": 10,
+  "profit_loss_statements": 0,
+  "cash_flow_statements": 3,
+  "total_tables": 13,
+  "table_details": [
+    {
+      "table_id": 1,
+      "type": "balance_sheet",
+      "page": 195,
+      "rows": 26,
+      "columns": 4
+    },
+    {
+      "table_id": 2,
+      "type": "balance_sheet",
+      "page": 196,
+      "rows": 11,
+      "columns": 4
+    },
+    {
+      "table_id": 3,
+      "type": "balance_sheet",
+      "page": 197,
+      "rows": 22,
+      "columns": 3
+    },
+    {
+      "table_id": 4,
+      "type": "balance_sheet",
+      "page": 198,
+      "rows": 17,
+      "columns": 4
+    },
+    {
+      "table_id": 5,
+      "type": "cash_flow",
+      "page": 204,
+      "rows": 6,
+      "columns": 1
+    },
+    {
+      "table_id": 6,
+      "type": "balance_sheet",
+      "page": 204,
+      "rows": 19,
+      "columns": 4
+    },
+    {
+      "table_id": 7,
+      "type": "cash_flow",
+      "page": 205,
+      "rows": 17,
+      "columns": 3
+    },
+    {
+      "table_id": 8,
+      "type": "balance_sheet",
+      "page": 275,
+      "rows": 27,
+      "columns": 4
+    },
+    {
+      "table_id": 9,
+      "type": "balance_sheet",
+      "page": 277,
+      "rows": 34,
+      "columns": 3
+    },
+    {
+      "table_id": 10,
+      "type": "balance_sheet",
+      "page": 278,
+      "rows": 17,
+      "columns": 3
+    },
+    {
+      "table_id": 11,
+      "type": "cash_flow",
+      "page": 284,
+      "rows": 6,
+      "columns": 1
+    },
+    {
+      "table_id": 12,
+      "type": "balance_sheet",
+      "page": 284,
+      "rows": 19,
+      "columns": 4
+    },
+    {
+      "table_id": 13,
+      "type": "balance_sheet",
+      "page": 285,
+      "rows": 12,
+      "columns": 3
+    }
+  ]
+}

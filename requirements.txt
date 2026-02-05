@@ -1,0 +1,22 @@
+# boto3                       
+# langchain
+# faiss-cpu
+# openai
+# pandas
+# numpy
+# tqdm
+
+boto3
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-openai==0.3.28
+langchain-text-splitters==0.3.8
+faiss-cpu
+openai
+pandas
+camelot-py
+tabula-py
+pdfplumber
+pytesseract
+pdf2image
+pillow

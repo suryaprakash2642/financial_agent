@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What is the total revenue of INFY in FY2023?",
+    "expected_keywords": ["21.3 billion", "revenue"]
+  },
+  {
+    "id": 2,
+    "question": "What is the operating margin of Infosys?",
+    "expected_keywords": ["21", "margin"]
+  },
+  {
+    "id": 3,
+    "question": "How many employees does INFY have?",
+    "expected_keywords": ["350000", "350,000"]
+  },
+  {
+    "id": 4,
+    "question": "What is the largest business segment by revenue?",
+    "expected_keywords": ["Financial Services", "38"]
+  },
+  {
+    "id": 5,
+    "question": "What is the expected revenue growth for FY2024?",
+    "expected_keywords": ["8", "12"]
+  }
+]

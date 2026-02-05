@@ -1,0 +1,36 @@
+id,question,answer,pass
+1,What is the total revenue of INFY in FY2023?,"(Page 197) Revenue from operations | 2.18 | 1,36,592 
+ 1,28,933
+
+(Page 277) Revenue from operations | 2.18 | 162,990 
+ 153,670
+
+(Page 197) Total expenses | 1,05,933 
+ 1,00,397",True
+2,What is the operating margin of Infosys?,"(Page 196) Total equity | 87,332 | 81,176
+
+(Page 204) Cash flow from operating activities:
+
+(Page 196) Other equity | 85,256 | 79,101",False
+3,How many employees does INFY have?,"(Page 278) Owners of the Company | 26,713 
+ 26,233
+
+(Page 278) Owners of the Company | 27,167 
+ 26,754
+
+(Page 197) Employee benefit expenses | 2.20 | 67,466 
+ 65,139",False
+4,What is the largest business segment by revenue?,"(Page 277) Revenue from operations | 2.18 | 162,990 
+ 153,670
+
+(Page 197) Revenue from operations | 2.18 | 1,36,592 
+ 1,28,933
+
+(Page 204) Cash flow from operating activities:",False
+5,What is the expected revenue growth for FY2024?,"(Page 197) Revenue from operations | 2.18 | 1,36,592 
+ 1,28,933
+
+(Page 277) Revenue from operations | 2.18 | 162,990 
+ 153,670
+
+(Page 204) Profit for the year | 25,568 | 27,234",True
